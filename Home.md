@@ -22,6 +22,8 @@
     - Article title - https://github.com/TIBHannover/Open-Science-Guides-Collection/blob/main/html/css/openscience.css#L284
     - Cover https://github.com/TIBHannover/Open-Science-Guides-Collection/blob/main/html/css/openscience.css#L39
 
+## Notes on GitHub Workflow
 
+See: https://tibhannover.github.io/Fidus-Writer-Manual/html/index.html
 
 
