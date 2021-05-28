@@ -1,5 +1,7 @@
 ## In General
 
+### **Ready to land** 'How to Land the Space Shuttle... from Space' https://www.youtube.com/watch?v=Jb4prVsXkZU
+
 * FYI I presented the project to colleauges at the Open Science Lab 19th May https://docs.google.com/presentation/d/1H-MZFNxR22_RNSCTZb3beR-u3-Uq0AtQqAkImBmrfnM/edit?usp=sharing 
 
 * Generally comment on the content of guides and formats. 
